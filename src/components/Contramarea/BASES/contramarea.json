@@ -1,0 +1,121 @@
+[
+  {
+    "categoria": "HOGAR",
+    "tipologia": "ACLARACION DE FACTURA",
+    "contenido": "Confirma las políticas de la campaña Creer en el cliente, y fideliza al cliente con un ajuste inmediato en su facturación. Sr(a) _____ entiendo su inconformidad y voy a aclararle a detalle su factura antes de continuar con su solicitud.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": "https://facturasclaro.paradigma.com.co/ebpTelmex/Login.aspx?"
+  },
+  {
+    "categoria": "HOGAR",
+    "tipologia": "FALLAS EN EL SERVICIO",
+    "contenido": "Sr(a) _____ en estos momentos empezaré a validar el servicio para poder detectar la falla y realizar las acciones necesarias para darle una solución. Queremos que tenga la mejor experiencia, vamos a realizar un soporte para su falla técnica en este momento con el objetivo de que su servicio funcione perfectamente.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": "http://100.126.23.19:3000/login"
+  },
+  {
+    "categoria": "HOGAR",
+    "tipologia": "INCREMENTO ANUAL",
+    "contenido": "Sr(a) _____ este incremento está establecido en el contrato, cumple con la normativa legal vigente, está regulado por la resolución 5111 y lo más importante es que nos permite como empresa prestadora de servicios de telecomunicaciones, seguir innovando y creciendo en infraestructura para brindarle cada día un mejor servicio.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "HOGAR",
+    "tipologia": "COBROS DE RECONEXION",
+    "contenido": "Confirma las políticas de la campaña Creer en el cliente, y fideliza al cliente con un ajuste inmediato en su facturación. Sr(a) _____ entiendo su inconformidad, sin embargo le confirmo que el cobro de reconexión se generó debido a que el servicio fue desconectado el día XXX, el pago ingresó el día XXX y el servicio se reconectó el día XXX. Por lo anterior, le sugerimos realizar el pago en las fechas establecidas para evitar estos cobros adicionales.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": "https://conectados.com.co/inicio/-/knowledge_base_article/0000/151864095/maximized?p_p_auth=bjRUFBGi"
+  },
+  {
+    "categoria": "HOGAR",
+    "tipologia": "FINALIZACION DE CAMPAÑA",
+    "contenido": "Sr(a) ____ todas estas campañas o beneficios tienen fecha de caducidad. Recuerde que usted tiene un plan por valor de XXX que le permite disfrutar de los siguientes servicios XXX. Tv: Claro Video Voz: Elegidos ilimitados, LDN y LDI @: Administración del módem y altas velocidades",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "MÓVIL",
+    "tipologia": "ACLARACION DE FACTURA",
+    "contenido": "Confirma las políticas de la campaña Creer en el cliente, y fideliza al cliente con un ajuste inmediato en su facturación. Sr(a). _____, entiendo su inconformidad y voy a aclararle a detalle su factura antes de continuar con su solicitud.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": "https://facturasclaro.paradigma.com.co/ebpTelmex/Login.aspx?"
+  },
+  {
+    "categoria": "MÓVIL",
+    "tipologia": "FALLAS EN EL SERVICIO(VOZ-DATOS-SMS)",
+    "contenido": "Sr(a). _____, en estos momentos empezaré a validar el servicio para poder detectar la falla y realizar las acciones necesarias para darle una solución. Queremos que tenga la mejor experiencia. Vamos a realizar un soporte para su falla técnica en este momento con el objetivo de que su servicio funcione perfectamente.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "MÓVIL",
+    "tipologia": "INCREMENTO ANUAL",
+    "contenido": "Sr(a). _____, este incremento está establecido en el contrato, cumple con la normativa legal vigente, está regulado por la Resolución 5111 y lo más importante es que nos permite, como empresa prestadora de servicios de telecomunicaciones, seguir innovando y creciendo en infraestructura para brindarle cada día un mejor servicio.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "MÓVIL",
+    "tipologia": "COBROS DE RECONEXION",
+    "contenido": "Confirma las políticas de la campaña Creer en el cliente, y fideliza al cliente con un ajuste inmediato en su facturación. Sr(a). _____, entiendo su inconformidad, sin embargo, le confirmo que el cobro de reconexión se generó debido a que el servicio fue desconectado el día XXX. El pago ingresó el día XXX y el servicio se reconectó el día XXX. Por lo anterior, le sugerimos realizar el pago en las fechas establecidas para evitar estos cobros adicionales.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": "https://conectados.com.co/inicio/-/knowledge_base_article/0000/151864095/maximized?p_p_auth=bjRUFBGi"
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "MAX",
+    "contenido": "MAX te ofrece series originales, estrenos exclusivos y documentales únicos. MAX te ofrece películas taquilleras, las más premiadas series originales, Films y documentales controversiales. 24 horas de programación de calidad, sin pausas comerciales. Además de tener los canales, recuérdale al cliente que puede disfrutar de la plataforma Streaming de MAX sin ningún costo adicional.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "HOTPACK",
+    "contenido": "Cuenta con el mejor entretenimiento Premium para adultos las 24 horas del día, con las mejores producciones sin interrupciones y en cualquier momento. Cuenta con toda la discreción en su facturación. Al tener el paquete contratado tiene también acceso al portal web HOT GO donde encuentra más contenido. Nuestros decodificadores cuentan con la opción de bloqueo parental y bloqueo selectivo de canales para su mayor tranquilidad. Cuenta con los mejores canales de entretenimiento para adultos como lo son: Playboy TV / HD, Venus, SeXtreme, Penthouse y Brazzers TV.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "CLARO VIDEO",
+    "contenido": "Es una plataforma de video a través de Internet que permite acceder a miles de películas, series, caricaturas, documentales, conciertos, karaoke y mucho más. Lo puedes utilizar en diferentes dispositivos, puedes vincular hasta 5 dispositivos diferentes. Películas de estreno para alquilar, por 24 y 48 horas. Cuenta con una versión ilimitada para acceder catálogo general con miles de películas, series y documentales sin costo adicional. Tiene la posibilidad de activar el control parental o paterno para asegurarse que el contenido que ven sus hijos es el adecuado, esta restricción se aplicaría a cualquier dispositivo vinculado a la cuenta. Cuenta con la opción para bloquear las compras estableciendo un PIN, esta restricción se aplicaría a cualquier dispositivo vinculado a la cuenta.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "GOLDEN PREMIERE",
+    "contenido": "Todo el entretenimiento cinematográfico internacional de gran éxito taquillero, lo podrás disfrutar a través de Golden Premier HD. Series de producción original sin cortes comerciales, sin censura y en idioma nativo. Golden Premier HD te ofrece una gama de películas subtituladas de acción y suspenso así como una barra nocturna para adultos. Películas de estreno y series en alta definición, con más de 470 títulos cinematográficos. Programación exclusiva para todas las generaciones con éxitos de taquilla y series populares entre los preadolescentes.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "WIN SPORTS +",
+    "contenido": "Es el nuevo canal de Win Sports, con 24 horas de programación. Ahí podrás ver el fútbol profesional colombiano en vivo, sin comerciales durante los partidos y con más cámaras. También tendrás 4 nuevos programas con mejores ayudas tecnológicas. Es un canal 100% dedicado al fútbol. En cada fecha verás todos los de la Liga, 3 de Torneo, 4 de Copa y 1 de Liga Femenina. También, los partidos de la Superliga colombiana. El campeonato de fútbol y hasta 4 partidos de la liga turca. Todos los partidos de la liga Colombiana, los podrás ver en Win Sports Más y solo algunos por el canal Win Sports de siempre.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "PAQUETE INTERNACIONAL",
+    "contenido": "France 24: Su programación incluye información económica y deportiva, meteorológica, debates de sociedad, crónicas sobre el arte de vivir a la francesa, grandes reportajes, perfiles y un informativo cultural. Rede Globo: Su programación es de telenovelas, temas actuales, culturales e incluso políticos. IVC Networks: Su programación consta de producciones originales, películas, series, telenovelas, espacios informativos y/o de opinión, y eventos deportivos. CGTN En español: Su programación por completo en idioma español desde Pekín, enfocándose en programas de entretenimiento informativos y educativos. Telefe HD: Su programación en gran parte está compuesta por telenovelas, series, comedias, magazines, miniseries, series juveniles, programas de entretenimiento, programas deportivos y noticieros, enfocada hacia la comunidad argentina e hispana en el mundo. Tv Chile: Su programación es de informativos, ficciones, programas de varios géneros, eventos deportivos y musicales. Zee Mundo: Su programación abarca cinco géneros y/o combinaciones tales como acción, romance, suspenso, drama y comedia. Tv Perú: Su programación es de informativos, educativos, culturales, turísticos, entretenimiento, gastronomía, entre ellos.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "UNIVERSAL +",
+    "contenido": "Es un paquete de canales premium con la mejor programación para todas las audiencias y miles de horas de contenido on demand. Comparándola con otras opciones de entretenimiento (por ejemplo, dos entradas al cine, entradas para un concierto o para un espectáculo deportivo), resulta más económica la contratación de este servicio. Con el paquete de Universal+, podrás complementar tu oferta con contenido absolutamente original y para toda la familia a través de series originales y recientemente estrenadas en USA.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  },
+  {
+    "categoria": "ADCIONALES",
+    "tipologia": "REVISTA 15 MINUTOS",
+    "contenido": "Es la revista número UNO de farándula mensual, en donde podrás encontrar las mejores noticias, chismes y el acontecer diario de los famosos.",
+    "observaciones": "BOTON MARCACIONES\nhttps://conectados.com.co/group/guest/marcaciones",
+    "link": null
+  }
+]

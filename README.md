@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Plantilla Web Training React
 
-## Getting Started
+Pagina web con disitintos desarrollos enfocados a formación.
 
-First, run the development server:
+## Check List Structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+#### The main structure to start creating a checklist, we need a JSON file on the Checklist/BASES folder with the next structure:
+
+```http
+  {
+	"TITLE": "TITULO CHECKLIST",
+	"DESCRIPCIONES": [
+		{
+			"check": "A",
+			"html": []
+        },
+		{
+			"check": "B",
+			"html": []
+        }
+    ]
+  }
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+#### on the file JSON we have "html": [ ] the sctructe of tis array is next with the description or information that checklist show
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```http
+  "html": [
+				{ "TITULO": "Protocolo Bienvenida" },
+				{"P": "1. El &tip[tooltip texto informativos]texto&tip &bolddescriptivo&bold,
+				en este caso un retrato de una persona, provoca en el &tip[significado de receptor]receptor&tip una
+				imagen tal que la realidad &bolddescripta&bold cobra forma, se materializa en su mente."},
+				{"BTN_JUMP": "Continuar desde el paso 'C'", "TO": "C"},
+				{"P": "2. Lorem ipsum dolor sit amet consectetur &tip[Puede ser una informacion
+				mas extensa del significado de esto] adipisicing&tip elit. Ipsam porro, &boldquisquam
+				consectetur provident&bold suscipit atque!"},
+				{ "IMG": "logoSIn.png" },
+				{ "SUBTITLE": "Subtitulo de la pagina" },
+				{ "LINK": "http://www.youtube.com", "NAME": "YouTube" },
+        ]
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+#### How to create Right Side (Description)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| JSON          | CHILDREN     | PROPS                      |
+| :------------ | :----------- | :------------------------- |
+| `"P"`         | `text`       | &bold - &tip[ ] - &tip     |
+| `"LINK"`      | `url`        | "NAME"                     |
+| `"BTN_JUMP"`  | `url`        | "NAME"                     |
+| `"IMG"`       | `name image` |                            |
+| `"SUBTITLE"`  | `text`       |                            |
+| `"LIST"`      | `array`      |                            |
+| `"IMPORTANT"` | `text`       | "TITLE"                    |
+| `"IMPORTANT"` | `text`       | "TITLE"                    |
+| `"SCRIPT"`    | `text`       |                            |
+| `"DATA_TEXT"` | `text`       | \* "POS"                   |
+| `"DATA_DATE"` | `text`       | \* "POS"                   |
+| `"DATA_BOOL"` | `text`       | _ "POS" - _ "SI" - \* "NO" |
+| `"DATA_LIST"` | `text`       | \* "TO"                    |

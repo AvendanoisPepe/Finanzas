@@ -1,0 +1,139 @@
+{
+	"SEGMENTS": [
+		{
+			"segment": "SWAT",
+			"icon": "home"
+		}
+	],
+	"NAVBAR": [
+		{
+			"title": "Inicio",
+			"route": "/",
+			"icon": "home"
+		},
+		{
+			"title": "Aplicativos web",
+			"route": "/appsweb",
+			"icon": "web",
+			"segments": ["SWAT"],
+			"dropDown": [
+				{
+					"title": "GO CONTACT",
+					"route": "https://atento-tmk-claro.gocontact.com/login.html",
+					"image": "imagen59.png"
+				},
+				{
+					"title": "Kactus",
+					"route": "https://cajerokactus.atento.com.co:8443/WebKactus/frmLogin.aspx?",
+					"image": "KACTUS.png"
+				},
+				{
+					"title": "En directo",
+					"route": "http://172.17.125.11/endirecto/web/index.php/main/login",
+					"image": "ENDIRECTO.png"
+				},
+				{
+					"title": "CAFÉ CLARO",
+					"route": "https://cafesite8.atento.com.co/cafe_claro_local/",
+					"image": "CAFEOPERACIONES.png"
+				},
+				{
+					"title": "CONECTADOS",
+					"route": "https://conectados.com.co/inicio",
+					"image": "conectados.png"
+				},
+				{
+					"title": "GAP",
+					"route": "172.17.125.11/Simplex",
+					"image": "GAP.png"
+				}
+			]
+		},
+		{
+			"title": "Llamadas",
+			"route": "/llamadas",
+			"icon": "Headset",
+			"segments": ["SWAT"]
+		},
+		{
+			"title": "Tipificador",
+			"route": "/tipificador",
+			"icon": "Activity",
+			"segments": ["SWAT"]
+		},
+		{
+			"title": "Contramarea",
+			"route": "/contramarea",
+			"icon": "AudioWaveform",
+			"segments": ["SWAT"]
+		},
+		{
+			"title": "Guiones",
+			"route": "/guionesWhatsapp",
+			"icon": "ScrollText",
+			"portada": false,
+			"segments": ["SWAT"],
+			"dropDown": [
+				{
+					"title": "Traslados",
+					"route": "/guionesTraslados",
+					"description": "Consulta y copia los guiones disponibles",
+					"icon": "messageCircleReply"
+				},
+				{
+					"title": "Whatsapp",
+					"route": "/guionesWhatsapp",
+					"description": "Consulta y copia los guiones disponibles",
+					"icon": "messageCircle"
+				}
+			]
+		},
+		{
+			"title": "Gana",
+			"route": "/gana",
+			"icon": "MessageCircleReply",
+			"segments": ["SWAT"]
+		},
+		{
+			"title": "Juegos",
+			"route": "/juegos",
+			"icon": "Gamepad2",
+			"portada": true,
+			"segments": ["SWAT"],
+			"dropDown": [
+				{
+					"title": "Juegos",
+					"route": "/juegos/typerace",
+					"description": "Diviertete y practica con los distintos juegos para mejorar en tu gestión",
+					"icon": "Gamepad2"
+				},
+				{
+					"title": "MasterType",
+					"route": "/juegos/mastertype",
+					"description": "Tipea lo más rápido posible, y no dejes caer las palabras",
+					"icon": "Gamepad2"
+				},
+				{
+					"title": "TypeSentence",
+					"route": "/juegos/typesentence",
+					"description": "Tipea la frase lo más rápido posible",
+					"icon": "Gamepad2"
+				}
+			]
+		},
+		{
+			"title": "Calculadoras",
+			"route": "/calculadoras/descuentos",
+			"icon": "Calculator",
+			"segments": ["SWAT"],
+			"dropDown": [
+				{
+					"title": "Calculadora de Descuentos",
+					"route": "/calculadoras/descuentos",
+					"description": "Calculadora de Descuentos",
+					"icon": "Calculator"
+				}
+			]
+		}
+	]
+}

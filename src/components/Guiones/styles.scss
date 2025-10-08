@@ -1,0 +1,435 @@
+@use '../../styles/variables' as *;
+
+.guiones {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+
+  &__buttons {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+
+    &__btn {
+      display: flex;
+      background-color: $p3-color;
+      font-size: 3.5rem;
+      color: $w-color;
+      padding: 6px 30px;
+      border-radius: 50px;
+      border: 2px solid black;
+      box-shadow: 4px 4px 10px rgb(0, 0, 0);
+      transition: all 0.3s ease-in-out;
+
+      &.act {
+        background-color: $s2-color;
+        color: $b-color;
+      }
+
+      &:hover {
+        background-color: $s2-color;
+        color: $b-color;
+      }
+
+      &:active {
+        border: none;
+        box-shadow: none;
+        transform: scale(0.9);
+      }
+
+      & svg {
+        width: 30px;
+        margin-left: 1rem;
+      }
+    }
+  }
+
+  &__content {
+    width: 80%;
+    height: 73%;
+    border: 2px solid black;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-color: $g-color;
+    box-shadow: 0px 0px 9px rgba(0, 0, 0, 0.849);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto;
+
+    &::-webkit-scrollbar {
+      width: 10px;
+      box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+      border-radius: 10px;
+      background-color: #1e1e1e;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      border-radius: 10px;
+      box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+      background-color: $s-color;
+    }
+
+
+    &__cargarExcel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border: 2px solid black;
+      width: 50%;
+      height: 150px;
+      background-color: $s-color;
+      border-radius: 20px;
+      box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.74);
+
+      & h2 {
+        padding: 5px;
+      }
+
+      &__buttons {
+        display: flex;
+        width: 80%;
+        justify-content: space-around;
+        margin-top: 2rem;
+
+        & a {
+          background-color: green;
+          padding: 10px 20px;
+          border-radius: 10px;
+          color: $w-color;
+          font-size: 1.4rem;
+          text-shadow: 1px 1px 3px black;
+          box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.74);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: 0.2s ease-in-out;
+
+          &:hover {
+            transform: scale(1.07);
+            box-shadow: 2px 2px 7px rgba(0, 128, 0, 0.719);
+          }
+
+          &:active {
+            transform: scale(0.9);
+            box-shadow: none;
+          }
+
+          & svg {
+            width: 15px;
+            margin-left: 1rem;
+          }
+        }
+
+        & input {
+          display: none;
+        }
+
+        & label {
+          cursor: pointer;
+          background-color: red;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 10px 20px;
+          color: $w-color;
+          font-size: 1.4rem;
+          border-radius: 10px;
+          text-shadow: 1px 1px 3px black;
+          box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.74);
+          transition: 0.2s ease-in-out;
+
+          &:hover {
+            transform: scale(1.07);
+            box-shadow: 2px 2px 7px rgba(128, 0, 0, 0.719);
+          }
+
+          &:active {
+            transform: scale(0.9);
+            box-shadow: none;
+          }
+
+          & svg {
+            width: 22px;
+            margin-left: 1rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+.buttonExcel {
+  z-index: 4;
+  position: absolute;
+  right: 40px;
+  bottom: 20px;
+
+  & input {
+    display: none;
+  }
+
+  & label {
+    background-color: $s-color;
+    padding: 11px 10px;
+    border-radius: 50px;
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.74);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+    & svg {
+      width: 3rem;
+      fill: $w-color;
+      transition: 0.3 ease-in-out;
+    }
+
+    &:hover {
+      background-color: $s2-color;
+    }
+
+    &:hover svg {
+      fill: $b-color;
+    }
+  }
+
+  &:hover p {
+    bottom: 55px;
+    opacity: 1;
+  }
+
+  & p {
+    position: absolute;
+    width: 160px;
+    right: -38px;
+    bottom: 45px;
+    font-size: 1.5rem;
+    background-color: $p-color;
+    padding: 5px 8px;
+    border-radius: 20px;
+    color: $w-color;
+    text-shadow: 1px 1px 3px black;
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.74);
+    z-index: 3;
+  }
+}
+
+.buttonDownload {
+  position: absolute;
+  bottom: 20px;
+  left: 55px;
+  z-index: 4;
+
+  & a {
+    background-color: green;
+    padding: 11px 14px;
+    border-radius: 50px;
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.74);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+    & svg {
+      width: 2rem;
+      fill: $w-color;
+      transition: 0.3 ease-in-out;
+    }
+
+    &:hover {
+      background-color: $s2-color;
+    }
+
+    &:hover svg {
+      fill: $b-color;
+    }
+  }
+
+  &:hover p {
+    bottom: 55px;
+    opacity: 1;
+  }
+
+  & p {
+    position: absolute;
+    width: 145px;
+    left: -45px;
+    bottom: 45px;
+    font-size: 1.5rem;
+    background-color: $p-color;
+    padding: 5px 8px;
+    border-radius: 20px;
+    color: $w-color;
+    text-shadow: 1px 1px 3px black;
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.74);
+    z-index: 3;
+  }
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 45%;
+  height: 300px;
+  border-radius: 0.75rem;
+  background-color: $w-color;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.719);
+  margin: 12px;
+
+  &.or2 {
+    width: 97%;
+    height: 90%;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .header {
+    position: relative;
+    background-clip: border-box;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.75rem;
+    background-color: $p-color;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.74);
+    width: 40%;
+    height: 30px;
+    font-size: 2rem;
+    color: $w-color;
+    text-shadow: 1px 1px 3px black;
+
+    p {
+      margin: auto;
+      text-align: center;
+    }
+  }
+
+  .info {
+    border: none;
+    padding: 1rem;
+    text-align: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 95%;
+    border-top: 1px solid $p3-color;
+
+    &::-webkit-scrollbar-track {
+      -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+      border-radius: 10px;
+      background-color: #F5F5F5;
+    }
+
+    &::-webkit-scrollbar {
+      width: 12px;
+      background-color: #F5F5F5;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      border-radius: 10px;
+      -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+      background-color: #D62929;
+    }
+
+    .guion {
+      font-size: 1.6rem;
+      white-space: pre-wrap;
+    }
+  }
+
+  .title {
+    color: rgb(38 50 56);
+    letter-spacing: 0;
+    font-weight: 600;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer {
+    padding: 0.75rem;
+    display: flex;
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgba(255, 0, 0, 0.514);
+    width: 100%;
+  }
+
+  .tag {
+    font-weight: 300;
+    font-size: .75rem;
+    display: block;
+  }
+
+  .action {
+    cursor: pointer;
+    width: 80px;
+    font-size: 1.8rem;
+    background-color: $s2-color;
+    color: $b-color;
+    height: 28px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+
+    &:hover {
+      background-color: $p-color;
+      color: $w-color;
+      transform: scale(1.1);
+      text-shadow: 1px 1px 3px black;
+    }
+
+    &:active {
+      transform: scale(0.9);
+    }
+  }
+}
+
+
+.alert {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alertBtn {
+  cursor: pointer !important;
+  width: 160px !important;
+  font-size: 1.8rem !important;
+  background-color: $s2-color !important;
+  color: $b-color !important;
+  height: 40px !important;
+  border-radius: 10px !important;
+  box-shadow: 2px 2px 5px black !important;
+  font-weight: bold !important;
+  transition: 0.2s ease-in-out !important;
+
+  &:hover {
+    background-color: $p-color !important;
+    color: $w-color !important;
+    transform: scale(1.1) !important;
+    text-shadow: 1px 1px 3px black !important;
+  }
+
+  &:active {
+    transform: scale(0.9) !important;
+  }
+}
